@@ -11,9 +11,11 @@ The demo can be downloaded for free. Follow the instructions for the demo versio
 3. Find "cabextract" for your platform.
 It is available on most platforms package manager, but [can also be downloaded from its official website](https://www.cabextract.org.uk/).
 
-4. Run `cabextract -L racerdemo.exe` to extract the games files. All files will automatically be converted to lowercase. You don't need "racerdemo.exe" anymore after this step, so it can be deleted.
+4. Run `cabextract -L racerdemo.exe` to extract the games files.
 
-5. Run your previously built "openswe1r" binary to start the game.
+5. You don't need "racerdemo.exe" anymore after this step, so it can be deleted.
+
+6. Run your previously built "openswe1r" binary to start the game.
 
 ## Option 2: Installing from disc
 
@@ -26,6 +28,36 @@ It is available on most platforms package manager, but [can also be downloaded f
 4. You don't need the disc anymore, so you can eject it now.
 
 5. Run your previously built "openswe1r" binary to start the game.
+
+## Option 3: Installing from gog.com
+
+*This is currently experimental!*
+
+1. Follow the [[Build Instructions]] to build OpenSWE1R for your platform.
+
+2. Download your game files from gog.com
+
+3. Clone our modified innoextract repository and check out the correct branch, then build it: (FIXME: This build is broken on Linux due to the path seperators and other stupidity)
+    ```
+    git clone https://github.com/immi101/innoextract.git
+    cd innoextract
+    git checkout gogextract
+    mkdir build
+    cd build
+    cmake ..
+    make -j 4
+    ```
+
+4. Run innoextract to extract your game files: (FIXME: Be more clear where and how to run this)
+    ```
+    ./innoextract -g setup_star_warstm_episode_i_-_racertm_1.0_\(20431\).exe -d out -L
+    ```
+
+5. Move the "data" folder and "swep1rcr.exe" to your to your "build/" folder.
+
+6. You don't need any other of the gog.com files anymore, so they can be deleted.
+
+7. Run your previously built "openswe1r" binary to start the game. (FIXME: This step is broken because gog.com broke the CD check)
 
 ---
 
