@@ -35,7 +35,7 @@ It is available on most platforms package manager, but [can also be downloaded f
 
 1. Follow the [[Build Instructions]] to build OpenSWE1R for your platform.
 
-2. Download your game files from gog.com
+2. Download your [game files from gog.com](https://www.gog.com/game/star_wars_episode_i_racer).
 
 3. Clone our modified innoextract repository and check out the correct branch, then build it: (FIXME: This build is broken on Linux due to the path seperators and other stupidity)
     ```
@@ -53,7 +53,7 @@ It is available on most platforms package manager, but [can also be downloaded f
     ./innoextract -g setup_star_warstm_episode_i_-_racertm_1.0_\(20431\).exe -d out -L
     ```
 
-5. Move the "data" folder and "swep1rcr.exe" to your to your "build/" folder.
+5. Move the "data/" folder and "swep1rcr.exe" to your to your "build/" folder.
 
 6. You don't need any other of the gog.com files anymore, so they can be deleted.
 
