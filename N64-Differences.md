@@ -1,4 +1,10 @@
+This is a list of technical differences in the N64 version.
+
 ## Filesystem
+
+There doesn't seem to be a filesystem on the N64 cartridges. Instead, the contents found in files on the PC, can be found at hardcoded offsets.
+
+These are offsets into the N64 cartridge ROMs where the level data can be found.
 
 ### Star Wars Episode I - Racer (Europe) (En,Fr,De).z64
 
