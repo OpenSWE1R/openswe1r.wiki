@@ -5,9 +5,13 @@
 * [A3D include files](http://www.codelooker.com/codec/9642SDISoundDeviceInterface/ia3dapi.h.html)
 * [I-FORCE documentation](http://contents.driverguide.com/content.php?id=137120&path=IFORCE.TXT&t=1)
 
-# Related projects
+# Related projects and documentation
 
 * [swe1r-tools](https://github.com/OpenSWE1R/swe1r-tools) (various tools to work with the game files)
 * [Sw_Racer](https://github.com/Olganix/Sw_Racer/) by Olganix (functional tools to work with the modelblock)
 * [RacerTools](https://github.com/Jisti007/RacerTools) by Jisti007 (trainer for speedrunning)
 * [swep1rcr-fix](https://github.com/ph4nt0m/swep1rcr-fix) by ph4nt0m (DirectX hook to address lack of z-clear)
+* [N64 High-Definition hack](https://github.com/PeterLemon/N64/tree/master/Hack/High%20Definition/Star%20Wars%20Episode%20I%20-%20Racer) by PeterLemon
+* [N64 Widescreen hack](https://github.com/PeterLemon/N64/tree/master/Hack/Widescreen/Star%20Wars%20Episode%20I%20-%20Racer) by PeterLemon
+* [The Cutting Room Floor about SWE1R N64](https://tcrf.net/Star_Wars_Episode_I:_Racer_(Nintendo_64))
+* [The Cutting Room Floor about SWE1R DC](https://tcrf.net/Star_Wars_Episode_I:_Racer_(Dreamcast))
