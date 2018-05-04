@@ -2,6 +2,7 @@ There are some known bugs in the original game:
 
 ## Engine
 
+* The game files are stored with up to 8 bits per channel. However, all textures seem to be converted to A4R4G4B4 or A1R5G5B5 during loading (which reduces the visual quality)
 * Right clicking a main menu item will leave that menu, when re-entering the menu, the menus hover effect is missing until it's clicked again
 * Hitting enter on selected menu item always goes forward, even if "Cancel" is selected
 * When one engine exploded, the other one is shown inside out (bad culling)
