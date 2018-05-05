@@ -55,7 +55,7 @@
 | Anakin Skywalker                                                                             | Model_000 | Model_002               | Model_087 & Model_245 (video) | Model_153 & Model_293   |
 | [Ark "Bumpy" Roose](https://www.giantbomb.com/ark-bumpy-roose/3005-5194/)                    | Model_013 | Model_014               | Model_096      |              |
 | [Ben Quadinaros](https://www.giantbomb.com/ben-quadinaros/3005-5165/)                        | Model_039 | Model_040               |  Model_094     |              |
-| [Boles Roor](https://www.giantbomb.com/boles-roor/3005-5178/)                                | Model_033 | Model_034               |                |              |
+| [Boles Roor](https://www.giantbomb.com/boles-roor/3005-5178/)                                | Model_033 | Model_034               |  Model_107     |              |
 | [Bozzie Baranta](https://www.giantbomb.com/bozzie-baranta/3005-5199/)                        | Model_031 | Model_032               |  Model_106     |              |
 | ["Bullseye" Navior](https://www.giantbomb.com/bullseye-navior/3005-5111/)                    | Model_045 | Model_046               |  Model_108     |              |
 | [Clegg Holdfast](https://www.giantbomb.com/clegg-holdfast/3005-5128/)                        | Model_025 | Model_026               | Model_097      |              |
@@ -66,11 +66,11 @@
 | [Fud Sang](https://www.giantbomb.com/fud-sang/3005-5114/)                                    | Model_037 | Model_038               | Model_102      |              |
 | [Gasgano](https://www.giantbomb.com/gasgano/3005-5162/)                                      | Model_023 | Model_024              | Model_088      |              |
 | [Jinn Reeso](https://www.giantbomb.com/jinn-reeso/3005-5113/) (Mars Guo alternative)         |           |                |                |              |
-| [Mars Guo](https://www.giantbomb.com/mars-guo/3005-5125/)                                    | Model_016 | Model_018               |                |              |
+| [Mars Guo](https://www.giantbomb.com/mars-guo/3005-5125/)                                    | Model_016 | Model_018               | Model_092      |              |
 | [Mawhonic](https://www.giantbomb.com/mawhonic/3005-5164/)                                    | Model_011 | Model_012               | Model_089      |              |
-| [Neva Kee](https://www.giantbomb.com/neva-kee/3005-5132/)                                    | Model_029 | Model_030               |                |              |
+| [Neva Kee](https://www.giantbomb.com/neva-kee/3005-5132/)                                    | Model_029 | Model_030               | Model_103      |              |
 | [Ody Mandrell](https://www.giantbomb.com/ody-mandrell/3005-5173/)                            | Model_035 | Model_036               | Model_090      |              |
-| [Ratts Tyerell](https://www.giantbomb.com/ratts-tyerell/3005-5197/)                          | Model_007 | Model_008               |                |              |
+| [Ratts Tyerell](https://www.giantbomb.com/ratts-tyerell/3005-5197/)                          | Model_007 | Model_008               | Model_093      |              |
 | [Sebulba](https://www.giantbomb.com/sebulba/3005-5161/)                                      | Model_005 | Model_006               | Model_091      |  Model_150   |
 | [Slide Paramita](https://www.giantbomb.com/slide-paramita/3005-5112/)                        | Model_041 | Model_042               | Model_104      |              |
 | [Teemto Pagalies](https://www.giantbomb.com/teemto-pagalies/3005-5176/)                      | Model_003 | Model_004               | Model_086      |              |
