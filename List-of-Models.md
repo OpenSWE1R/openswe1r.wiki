@@ -167,8 +167,8 @@
 | StartLineObject        | Model_310 |
 | ballonInSky            | Model_308 |
 | Flag                   | Model_048 |
-| littleFlag             | Model_196 |
-| littleFlag2            | Model_197 |
+| littleFlag (AndoPrime Signalisation)  | Model_196 |
+| littleFlag2 (same)     | Model_197 |
 | Flag First Blue        | Model_123 |
 | Flag Second Red        | Model_125 |
 | Flag Third White       | Model_126 |
