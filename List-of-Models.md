@@ -260,7 +260,7 @@
 |                        | Model_065 |            |
 |                        | Model_066 |            |
 |                        | Model_067 |            |
-|                        | Model_070 |            |
+| plane For Garage's Robot Fly | Model_070 |            |
 |                        | Model_072 |            |
 |                        | Model_073 |            |
 |                        | Model_074 |            |
