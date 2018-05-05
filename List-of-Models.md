@@ -275,13 +275,10 @@
 |                        | Model_314 |            |
 |                        | Model_321 |            |
 |                        | Model_322 |            |
-
 | PartOfStageForVideo    | Model_285 |            |
 | sortMapStageNotFinished| Model_297 |            |
-
 | texturedCircle         | Model_151 |            |
 | texturedCircle         | Model_320 |            |
-
 | for explosion AnakinPod| Model_318 |            |
 | for explosion (for who)| Model_155 |            |
 | for explosion (for who)| Model_251 |            |
