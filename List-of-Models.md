@@ -51,31 +51,31 @@
 
 | [Name Character](https://www.giantbomb.com/star-wars-episode-i-racer/3030-13526/characters/) | ModelPod  | ModelPod_Lod | ModelCharacter | ModForVideo  |
 |----------------------------------------------------------------------------------------------|-----------|--------------|----------------|--------------|
-| [Aldar Beedo](https://www.giantbomb.com/aldar-beedo/3005-5168/)                              | Model_010 | Model_009               |                |              |
-| Anakin Skywalker                                                                             | Model_000 | Model_002               | Model_245      | Model_153 & Model_293   |
-| [Ark "Bumpy" Roose](https://www.giantbomb.com/ark-bumpy-roose/3005-5194/)                    | Model_013 | Model_014               |                |              |
-| [Ben Quadinaros](https://www.giantbomb.com/ben-quadinaros/3005-5165/)                        | Model_039 | Model_040               |                |              |
+| [Aldar Beedo](https://www.giantbomb.com/aldar-beedo/3005-5168/)                              | Model_010 | Model_009               | Model_105      |              |
+| Anakin Skywalker                                                                             | Model_000 | Model_002               | Model_087 & Model_245 (video) | Model_153 & Model_293   |
+| [Ark "Bumpy" Roose](https://www.giantbomb.com/ark-bumpy-roose/3005-5194/)                    | Model_013 | Model_014               | Model_096      |              |
+| [Ben Quadinaros](https://www.giantbomb.com/ben-quadinaros/3005-5165/)                        | Model_039 | Model_040               |  Model_094     |              |
 | [Boles Roor](https://www.giantbomb.com/boles-roor/3005-5178/)                                | Model_033 | Model_034               |                |              |
-| [Bozzie Baranta](https://www.giantbomb.com/bozzie-baranta/3005-5199/)                        | Model_031 | Model_032               |                |              |
-| ["Bullseye" Navior](https://www.giantbomb.com/bullseye-navior/3005-5111/)                    | Model_045 | Model_046               |                |              |
-| [Clegg Holdfast](https://www.giantbomb.com/clegg-holdfast/3005-5128/)                        | Model_025 | Model_026               |                |              |
+| [Bozzie Baranta](https://www.giantbomb.com/bozzie-baranta/3005-5199/)                        | Model_031 | Model_032               |  Model_106     |              |
+| ["Bullseye" Navior](https://www.giantbomb.com/bullseye-navior/3005-5111/)                    | Model_045 | Model_046               |  Model_108     |              |
+| [Clegg Holdfast](https://www.giantbomb.com/clegg-holdfast/3005-5128/)                        | Model_025 | Model_026               | Model_097      |              |
 | [Cy Yunga](https://www.giantbomb.com/cy-yunga/3005-5115/)  ("Bullseye" Navior alternative)   |           |                |                |              |
-| [Dud Bolt](https://www.giantbomb.com/dud-bolt/3005-5169/)                                    | Model_021 | Model_022                              |                |              |
+| [Dud Bolt](https://www.giantbomb.com/dud-bolt/3005-5169/)                                    | Model_021 | Model_022                              | Model_098      |              |
 | [Ebe Endocott](https://www.giantbomb.com/ebe-endocott/3005-5121/)                            | Model_019 | Model_020               |                |              |
-| [Elan Mak](https://www.giantbomb.com/elan-mak/3005-5170/)                                    | Model_027 | Model_028               |                |              |
-| [Fud Sang](https://www.giantbomb.com/fud-sang/3005-5114/)                                    | Model_037 | Model_038               |                |              |
-| [Gasgano](https://www.giantbomb.com/gasgano/3005-5162/)                                      | Model_023 | Model_024              |                |              |
+| [Elan Mak](https://www.giantbomb.com/elan-mak/3005-5170/)                                    | Model_027 | Model_028               | Model_100      |              |
+| [Fud Sang](https://www.giantbomb.com/fud-sang/3005-5114/)                                    | Model_037 | Model_038               | Model_102      |              |
+| [Gasgano](https://www.giantbomb.com/gasgano/3005-5162/)                                      | Model_023 | Model_024              | Model_088      |              |
 | [Jinn Reeso](https://www.giantbomb.com/jinn-reeso/3005-5113/) (Mars Guo alternative)         |           |                |                |              |
 | [Mars Guo](https://www.giantbomb.com/mars-guo/3005-5125/)                                    | Model_016 | Model_018               |                |              |
-| [Mawhonic](https://www.giantbomb.com/mawhonic/3005-5164/)                                    | Model_011 | Model_012               |                |              |
+| [Mawhonic](https://www.giantbomb.com/mawhonic/3005-5164/)                                    | Model_011 | Model_012               | Model_089      |              |
 | [Neva Kee](https://www.giantbomb.com/neva-kee/3005-5132/)                                    | Model_029 | Model_030               |                |              |
-| [Ody Mandrell](https://www.giantbomb.com/ody-mandrell/3005-5173/)                            | Model_035 | Model_036               |                |              |
+| [Ody Mandrell](https://www.giantbomb.com/ody-mandrell/3005-5173/)                            | Model_035 | Model_036               | Model_090      |              |
 | [Ratts Tyerell](https://www.giantbomb.com/ratts-tyerell/3005-5197/)                          | Model_007 | Model_008               |                |              |
-| [Sebulba](https://www.giantbomb.com/sebulba/3005-5161/)                                      | Model_005 | Model_006               |                |              |
-| [Slide Paramita](https://www.giantbomb.com/slide-paramita/3005-5112/)                        | Model_041 | Model_042               |                |              |
-| [Teemto Pagalies](https://www.giantbomb.com/teemto-pagalies/3005-5176/)                      | Model_003 | Model_004               |                |              |
-| [Toy Dampner](https://www.giantbomb.com/toy-dampner/3005-5200/)                              | Model_043 | Model_044               |                |              |
-| [Wan Sandage](https://www.giantbomb.com/wan-sandage/3005-5181/)                              | Model_015 | Model_017               |                |              |
+| [Sebulba](https://www.giantbomb.com/sebulba/3005-5161/)                                      | Model_005 | Model_006               | Model_091      |  Model_150   |
+| [Slide Paramita](https://www.giantbomb.com/slide-paramita/3005-5112/)                        | Model_041 | Model_042               | Model_104      |              |
+| [Teemto Pagalies](https://www.giantbomb.com/teemto-pagalies/3005-5176/)                      | Model_003 | Model_004               | Model_086      |              |
+| [Toy Dampner](https://www.giantbomb.com/toy-dampner/3005-5200/)                              | Model_043 | Model_044               | Model_101      |              |
+| [Wan Sandage](https://www.giantbomb.com/wan-sandage/3005-5181/)                              | Model_015 | Model_017               | Model_099      |              |
 
 
 # List Upgrade
@@ -143,7 +143,7 @@
 | [Control Shift Plate](http://starwars.wikia.com/wiki/Control_Shift_Plate) | Model_051 |
 | [Control Vectro-Jet](http://starwars.wikia.com/wiki/Control_Vectro-Jet)   | Model_052 |
 | [Control Coupling](http://starwars.wikia.com/wiki/Control_Coupling)       | Model_053 |
-| [Control Nozzle  ](http://starwars.wikia.com/wiki/Control_Nozzle)         |           |
+| [Control Nozzle  ](http://starwars.wikia.com/wiki/Control_Nozzle)         | Model_054 |
 | [Control Stabilizer](http://starwars.wikia.com/wiki/Control_Stabilizer)   | Model_064 & Model_240 |
 
 ## Anti-Skid
@@ -164,16 +164,32 @@
 | Name                   | Model     |
 |------------------------|-----------|
 | RaceDirectionArrow     | Model_071 |
+| StartLineObject        | Model_310 |
 | ballonInSky            | Model_308 |
 | Flag                   | Model_048 |
 | littleFlag             | Model_196 |
 | littleFlag2            | Model_197 |
+| Flag First Blue        | Model_123 |
+| Flag Second Red        | Model_125 |
+| Flag Third White       | Model_126 |
+| coffer                 | Model_060 |
+| double coffer          | Model_068 |
+| quad coffer            | Model_069 |
+| RockOnMiddleSubwayNoGravity| Model_082 |
+| AnakinPod_LightningBolt| Model_049 |
+| AnakinPod_LightningBolt| Model_316 |
+| AnakinPod_LB_2plane    | Model_146 |
+| flames                 | Model_294 |
+| flames                 | Model_317 |
+| Machine from MonGazza  | Model_312 |
 
 ### Cantina's Objects
 | Name                   | Model     |
 |------------------------|-----------|
 | Room                   | Model_154 |
 | Barman                 | Model_244 |
+| Robot With Tool        | Model_109 |
+| Holograme_Course_Menu  | Model_175 |
 | CantinaHoloPlaneteA    | Model_076 |
 | CantinaHoloPlaneteB    | Model_077 |
 | CantinaHoloPlaneteC    | Model_078 |
@@ -189,21 +205,91 @@
 ### Watto's Store
 | Name                   | Model     |
 |------------------------|-----------|
+| Room                   | Model_084 |
+| Watto                  | Model_110 |
 | JarJarBinks            | Model_246 |
 | Jawas                  | Model_247 |
 | R2D2                   | Model_248 |
 | Qui_Gon_Jinn           | Model_319 |
 
-### Buildings For Video
+### Garage
 | Name                   | Model     |
 |------------------------|-----------|
+| Room                   | Model_083 |
+| CreatureA              | Model_111 |
+| CreatureB              | Model_112 |
+
+
+### Buildings/Scenes For Video
+| Name                   | Model     |
+|------------------------|-----------|
+| Logo LucasArt          | Model_287 |
 | StartOfTatooine        | Model_127 |
 | commentator_s_lodge    | Model_278 |
 | AquilarisStadium       | Model_281 |
 | StartOfOrdIbanna       | Model_282 |
 | StartOfBaronda         | Model_283 |
+| StartofMonGazza        | Model_284 |
+| Jabba's place          | Model_149 |
+| Jabba's place + racers | Model_152 |
+| Jabba's place          | Model_286 |
+| Pods                   | Model_156 |
+| Pods + Character       | Model_288 |
+| Pods + Character       | Model_290 |
+| Pods + Character       | Model_291 |
+| Pods + Character       | Model_292 |
 
-### Others For Video
-| Name                   | Model     |
-|------------------------|-----------|
-| Logo LucasArt          | Model_287 |
+
+
+
+
+
+
+### Unknow / have to search deapper (screenshot will come soon)
+| Name                   | Model     | screenshot |
+|------------------------|-----------|------------|
+|                        | Model_047 |            |
+|                        | Model_055 |            |
+|                        | Model_056 |            |
+|                        | Model_057 |            |
+|                        | Model_058 |            |
+|                        | Model_059 |            |
+|                        | Model_061 |            |
+|                        | Model_062 |            |
+|                        | Model_063 |            |
+|                        | Model_065 |            |
+|                        | Model_066 |            |
+|                        | Model_067 |            |
+|                        | Model_070 |            |
+|                        | Model_072 |            |
+|                        | Model_073 |            |
+|                        | Model_074 |            |
+|                        | Model_075 |            |
+|                        | Model_113 |            |
+|                        | Model_114 |            |
+|                        | Model_120 |            |
+|                        | Model_124 |            |
+|                        | Model_147 |            |
+|                        | Model_176 |            |
+|                        | Model_313 |            |
+|                        | Model_314 |            |
+|                        | Model_321 |            |
+|                        | Model_322 |            |
+
+| PartOfStageForVideo    | Model_285 |            |
+| sortMapStageNotFinished| Model_297 |            |
+
+| texturedCircle         | Model_151 |            |
+| texturedCircle         | Model_320 |            |
+
+| for explosion AnakinPod| Model_318 |            |
+| for explosion (for who)| Model_155 |            |
+| for explosion (for who)| Model_251 |            |
+| for explosion (for who)| Model_252 |            |
+| for explosion (for who)| Model_295 |            |
+| for explosion (for who)| Model_296 |            |
+| for explosion (for who)| Model_306 |            |
+| for explosion (for who)| Model_307 |            |
+| for explosion (for who)| Model_309 |            |
+| for explosion (for who)| Model_311 |            |
+
