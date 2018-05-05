@@ -175,7 +175,6 @@
 | coffer                 | Model_060 |
 | double coffer          | Model_068 |
 | quad coffer            | Model_069 |
-| RockOnMiddleSubwayNoGravity| Model_082 |
 | AnakinPod_LightningBolt| Model_049 |
 | AnakinPod_LightningBolt| Model_316 |
 | AnakinPod_LB_2plane    | Model_146 |
@@ -196,6 +195,7 @@
 | CantinaHoloPlaneteD    | Model_079 |
 | CantinaHoloPlaneteE    | Model_080 |
 | CantinaHoloPlaneteF    | Model_081 |
+| Rock (as plannet)      | Model_082 |
 
 ### Breaker's yard
 | Name                   | Model     |
