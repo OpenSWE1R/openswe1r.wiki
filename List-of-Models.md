@@ -61,7 +61,7 @@
 | [Clegg Holdfast](https://www.giantbomb.com/clegg-holdfast/3005-5128/)                        | Model_025 | Model_026               | Model_097      |              |
 | [Cy Yunga](https://www.giantbomb.com/cy-yunga/3005-5115/)  ("Bullseye" Navior alternative)   |           |                |                |              |
 | [Dud Bolt](https://www.giantbomb.com/dud-bolt/3005-5169/)                                    | Model_021 | Model_022                              | Model_098      |              |
-| [Ebe Endocott](https://www.giantbomb.com/ebe-endocott/3005-5121/)                            | Model_019 | Model_020               |                |              |
+| [Ebe Endocott](https://www.giantbomb.com/ebe-endocott/3005-5121/)                            | Model_019 | Model_020               | Model_095      |              |
 | [Elan Mak](https://www.giantbomb.com/elan-mak/3005-5170/)                                    | Model_027 | Model_028               | Model_100      |              |
 | [Fud Sang](https://www.giantbomb.com/fud-sang/3005-5114/)                                    | Model_037 | Model_038               | Model_102      |              |
 | [Gasgano](https://www.giantbomb.com/gasgano/3005-5162/)                                      | Model_023 | Model_024              | Model_088      |              |
