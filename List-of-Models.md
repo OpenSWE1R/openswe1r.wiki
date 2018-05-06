@@ -232,7 +232,7 @@ Series Lod ForVideo : from Model_298 to Model_303
 | CreatureA              | Model_111 |
 | CreatureB              | Model_112 |
 
-### Buildings/Scenes for track intro scene (N64)
+### Buildings/Scenes for track intro cutscene (N64)
 
 | Name                   | Model     |
 |------------------------|-----------|
@@ -251,6 +251,12 @@ Series Lod ForVideo : from Model_298 to Model_303
 | Pods + Character       | Model_290 |
 | Pods + Character       | Model_291 |
 | Pods + Character       | Model_292 |
+
+### Others
+
+| Name                   | Model     | screenshot |
+|------------------------|-----------|------------|
+| N64 Memory Expansion Pak | Model_322 | <img src="https://i.imgur.com/YcLyodv.jpg" width="250"> |
 
 ### Unknow
 
@@ -282,7 +288,6 @@ Series Lod ForVideo : from Model_298 to Model_303
 |                        | Model_313 | <img src="https://i.imgur.com/FsgIYY5.jpg" width="250"> |
 |                        | Model_314 | <img src="https://i.imgur.com/keEIzyZ.jpg" width="250"> |
 |                        | Model_321 | <img src="https://i.imgur.com/Dj9lEhV.jpg" width="250"> |
-|                        | Model_322 | <img src="https://i.imgur.com/YcLyodv.jpg" width="250"> |
 | PartOfStageForVideo    | Model_285 | <img src="https://i.imgur.com/XAm1bCL.jpg" width="250"> |
 | sortMapStageNotFinished| Model_297 | <img src="https://i.imgur.com/bC8PD9g.jpg" width="250"> |
 | texturedCircle         | Model_151 | <img src="https://i.imgur.com/1zyTzke.jpg" width="250"> |
