@@ -1,5 +1,6 @@
+This is a list of models found in the Windows version of the game.
 
-# Track list
+# Tracks
 
 ## Series "Amateur" (S1)
 
@@ -47,7 +48,7 @@
 | 3-Inferno                 | Baroonda  | Ben Quadinaros                | Model_129  |  Model_191   |
 
 
-# Pod list / Characters
+# Characters / Pods
 
 | [Name Character](https://www.giantbomb.com/star-wars-episode-i-racer/3030-13526/characters/) | ModelPod  | ModelPod_Lod | ModelCharacter | ModForVideo  |
 |----------------------------------------------------------------------------------------------|-----------|--------------|----------------|--------------|
@@ -85,7 +86,7 @@ Series Lod ForVideo : from Model_298 to Model_303
 
 
 
-# List Upgrade
+# Upgrades
 
 ## Repair Rate
 
