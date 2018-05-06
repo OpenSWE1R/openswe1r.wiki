@@ -167,7 +167,8 @@ Series Lod ForVideo : from Model_298 to Model_303
 
 ## Miscellaneous
 
-### Race's Objects
+### Race Objects
+
 | Name                   | Model     |
 |------------------------|-----------|
 | RaceDirectionArrow     | Model_071 |
@@ -190,6 +191,7 @@ Series Lod ForVideo : from Model_298 to Model_303
 | Machine from MonGazza  | Model_312 |
 
 ### Cantina's Objects
+
 | Name                   | Model     |
 |------------------------|-----------|
 | Room                   | Model_154 |
@@ -205,11 +207,13 @@ Series Lod ForVideo : from Model_298 to Model_303
 | Rock (as plannet)      | Model_082 |
 
 ### Breaker's yard
+
 | Name                   | Model     |
 |------------------------|-----------|
 | Room                   | Model_085 |
 
 ### Watto's Store
+
 | Name                   | Model     |
 |------------------------|-----------|
 | Room                   | Model_084 |
@@ -220,14 +224,15 @@ Series Lod ForVideo : from Model_298 to Model_303
 | Qui_Gon_Jinn           | Model_319 |
 
 ### Garage
+
 | Name                   | Model     |
 |------------------------|-----------|
 | Room                   | Model_083 |
 | CreatureA              | Model_111 |
 | CreatureB              | Model_112 |
 
+### Buildings/Scenes for track intro scene (N64)
 
-### Buildings/Scenes For Video
 | Name                   | Model     |
 |------------------------|-----------|
 | Logo LucasArt          | Model_287 |
@@ -246,13 +251,8 @@ Series Lod ForVideo : from Model_298 to Model_303
 | Pods + Character       | Model_291 |
 | Pods + Character       | Model_292 |
 
+### Unknow
 
-
-
-
-
-
-### Unknow / have to search deapper (screenshot will come soon)
 | Name                   | Model     | screenshot |
 |------------------------|-----------|------------|
 |                        | Model_047 |            |
