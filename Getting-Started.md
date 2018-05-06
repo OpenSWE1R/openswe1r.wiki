@@ -37,7 +37,7 @@ It is available on most platforms package manager, but [can also be downloaded f
 
 2. Buy and download your [game files from gog.com](https://www.gog.com/game/star_wars_episode_i_racer).
 
-3. Clone our modified innoextract repository and check out the correct branch, then build it: (FIXME: This build is broken on Linux due to the path seperators and other stupidity)
+3. Clone our modified innoextract repository and check out the correct branch, then build it:
     ```
     git clone https://github.com/immi101/innoextract.git
     cd innoextract
@@ -48,10 +48,16 @@ It is available on most platforms package manager, but [can also be downloaded f
     make -j 4
     ```
 
-4. Run innoextract to extract your game files: (FIXME: Be more clear where and how to run this)
+4. Run innoextract to extract your game files:
     ```
-    ./innoextract -g setup_star_warstm_episode_i_-_racertm_1.0_\(20431\).exe -d out -L
+    ./innoextract -g -L setup_star_warstm_episode_i_-_racertm_1.0_\(20431\).exe -d out
     ```
+  The -g option (and the gogextract branch selected in the last step) adds support for GOG-style installers; without it innoextract would silently ignore most of the files in your setup .exe.  -L forces all extracted filenames to be in lowercase.  The "-d out" specifies the subdirectory into which to unpack the files, and is entirely optional.
+
+   For newer GOG installers (at least version 20503), you will need to manually rearrange a few directories after running innoextract.  Change into the game's root directory (e.g. "cd out" if you used the "-d out" option above) and run the commands (for Linux or MacOS; use "move" instead of "mv -i" for Windows)
+
+    mv -i __support/save/data/* data
+    mv -i app/save/data/config/current data/config
 
 5. Move the "data/" folder and "swep1rcr.exe" to your to your "build/" folder.
 
