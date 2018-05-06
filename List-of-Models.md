@@ -77,6 +77,11 @@
 | [Toy Dampner](https://www.giantbomb.com/toy-dampner/3005-5200/)                              | Model_043 | Model_044               | Model_101      |              |
 | [Wan Sandage](https://www.giantbomb.com/wan-sandage/3005-5181/)                              | Model_015 | Model_017               | Model_099      |              |
 
+Series Lod 2: from Model_207 to Model_229
+Series Lod 3: from Model_254 to Model_277
+Series Lod ForVideo : from Model_298 to Model_303
+
+
 
 # List Upgrade
 
