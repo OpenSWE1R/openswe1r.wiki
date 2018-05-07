@@ -193,19 +193,27 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 
 ### Cantina's Objects
 
-| Name                   | Model     |
-|------------------------|-----------|
-| Room                   | <!--M-->154 |
-| Barman                 | <!--M-->244 |
-| Robot With Tool        | <!--M-->109 |
-| Holograme_Course_Menu  | <!--M-->175 |
-| CantinaHoloPlaneteA    | <!--M-->76 |
-| CantinaHoloPlaneteB    | <!--M-->77 |
-| CantinaHoloPlaneteC    | <!--M-->78 |
-| CantinaHoloPlaneteD    | <!--M-->79 |
-| CantinaHoloPlaneteE    | <!--M-->80 |
-| CantinaHoloPlaneteF    | <!--M-->81 |
-| Rock (Ovoo IV)         | <!--M-->82 |
+| Name                   | Model     | textureIndex |
+|------------------------|-----------|--------------|
+| Room                   | <!--M-->154 |            |
+| Barman                 | <!--M-->244 |            |
+| Robot With Tool        | <!--M-->109 |            |
+| Holograme_Course_Menu  | <!--M-->175 |            |
+| PlaneteA ?             | <!--M-->76 | 690 & 691   |
+| PlaneteB ?             | <!--M-->77 | 118        |
+| PlaneteC ?             | <!--M-->78 | 12         |
+| Tatooine               | <!--M-->79 | 692        |
+| Baroonda               | <!--M-->80 | 693        |
+| Moon                   | <!--M-->81 | 125        |
+| Ovoo IV (Asteroid)     | <!--M-->82 | 694        |
+
+| Mon Gazza              | <!--M-->116 | 955        |
+| Ando Prime             | <!--M-->117 | 956        |
+| Aquilaris              | <!--M-->118 | 957        |
+| Baroonda (2 ?)         | <!--M-->119 | 959        |
+| Malastare              | <!--M-->121 | 960        |
+| Ord Ibanna             | <!--M-->253 | 1555       |
+
 
 ### Breaker's yard
 
