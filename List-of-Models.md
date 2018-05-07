@@ -200,7 +200,7 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 | Robot With Tool        | <!--M-->109 |            |
 | Holograme_Course_Menu  | <!--M-->175 |            |
 | PlaneteA ?             | <!--M-->76 | 690 & 691   |
-| PlaneteB ?             | <!--M-->77 | 118        |
+| PlaneteB ? (look like Clouds in video of Ord Ibanna)            | <!--M-->77 | 118        |
 | PlaneteC ?             | <!--M-->78 | 12         |
 | Tatooine               | <!--M-->79 | 692        |
 | Baroonda               | <!--M-->80 | 693        |
