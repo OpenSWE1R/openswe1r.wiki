@@ -54,12 +54,14 @@ It is available on most platforms package manager, but [can also be downloaded f
     ```
     ./innoextract -g -L setup_star_warstm_episode_i_-_racertm_1.0_\(20431\).exe -d out
     ```
-  The -g option (and the gogextract branch selected in the last step) adds support for GOG-style installers; without it innoextract would silently ignore most of the files in your setup .exe.  -L forces all extracted filenames to be in lowercase.  The "-d out" specifies the subdirectory into which to unpack the files, and is entirely optional.
+    The `-d out` specifies the subdirectory into which to unpack the files, and is entirely optional.
 
-   For newer GOG installers (at least version 20503), you will need to manually rearrange a few directories after running innoextract.  Change into the game's root directory (e.g. "cd out" if you used the "-d out" option above) and run the commands (for Linux or MacOS; use "move" instead of "mv -i" for Windows)
+    For newer GOG installers (at least version 20503), you will need to manually rearrange a few directories after running innoextract.  Change into the game's root directory (e.g. `cd out` if you used the `-d out` option above) and run the following commands (for Windows: use `move` instead of `mv -i`)
 
+    ```
     mv -i __support/save/data/* data
     mv -i app/save/data/config/current data/config
+    ```
 
 5. Move the "data/" folder and "swep1rcr.exe" to your to your "build/" folder.
 
