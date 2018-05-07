@@ -21,3 +21,8 @@ These are found in "Software\LucasArts Entertainment Company LLC\Star Wars: Epis
 *Unknown*
 #### "DevMode"
 *Unknown*
+
+<!-- Why didn't we list the following already? Probably missing others too...-->
+
+#### "CD Path"
+*Unknown*
