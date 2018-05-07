@@ -25,6 +25,8 @@ It is available on most platforms package manager, but [can also be downloaded f
 
 3. Copy all files and folders from the "gnome/" folder to your "build/" folder.
 
+    *This step assumes that all filenames are lowercase on your disc. If this is not the case, then you might have to rename all of them to lowercase to make OpenSWE1R work. See issue [#43](https://github.com/OpenSWE1R/openswe1r/issues/43)*
+
 4. You don't need the disc anymore, so you can eject it now.
 
 5. Run your previously built "openswe1r" binary to start the game.
