@@ -205,7 +205,7 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 | CantinaHoloPlaneteD    | <!--M-->79 |
 | CantinaHoloPlaneteE    | <!--M-->80 |
 | CantinaHoloPlaneteF    | <!--M-->81 |
-| Rock (as plannet)      | <!--M-->82 |
+| Rock (Ovoo IV)         | <!--M-->82 |
 
 ### Breaker's yard
 
