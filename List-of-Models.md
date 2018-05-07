@@ -206,7 +206,6 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 | Baroonda               | <!--M-->80 | 693        |
 | Moon                   | <!--M-->81 | 125        |
 | Ovoo IV (Asteroid)     | <!--M-->82 | 694        |
-
 | Mon Gazza              | <!--M-->116 | 955        |
 | Ando Prime             | <!--M-->117 | 956        |
 | Aquilaris              | <!--M-->118 | 957        |
