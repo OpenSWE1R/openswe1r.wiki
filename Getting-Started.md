@@ -56,12 +56,14 @@ It is available on most platforms package manager, but [can also be downloaded f
     ```
     The `-d out` specifies the subdirectory into which to unpack the files, and is entirely optional.
 
-    For newer GOG installers (at least version 20503), you will need to manually rearrange a few directories after running innoextract.  Change into the game's root directory (e.g. `cd out` if you used the `-d out` option above) and run the following commands (for Windows: use `move` instead of `mv -i`)
+    Change into the game's root directory (e.g. `cd out` if you used the `-d out` option above) and run the following commands:
 
     ```
-    mv -i __support/save/data/* data
-    mv -i app/save/data/config/current data/config
+    cp -r __support/save/* ./
+    cp -r app/save/* ./
     ```
+
+    *(for Windows: use `copy` instead of `cp -r`)*
 
 5. Move the "data/" folder and "swep1rcr.exe" to your to your "build/" folder.
 
