@@ -50,37 +50,33 @@ This is a list of models found in the Windows version of the game.
 
 # Characters / Pods
 
-| [Name Character](https://www.giantbomb.com/star-wars-episode-i-racer/3030-13526/characters/) | ModelPod  | ModelPod_Lod | ModelCharacter | ModForVideo  |
-|----------------------------------------------------------------------------------------------|-----------|--------------|----------------|--------------|
-| [Aldar Beedo](https://www.giantbomb.com/aldar-beedo/3005-5168/)                              | <!--M-->10 | <!--M-->9                | <!--M-->105      |              |
-| Anakin Skywalker                                                                             | <!--M-->0  | <!--M-->2                | <!--M-->87, <!--M-->245 (video) | <!--M-->153, <!--M-->293   |
-| [Ark "Bumpy" Roose](https://www.giantbomb.com/ark-bumpy-roose/3005-5194/)                    | <!--M-->13 | <!--M-->14               | <!--M-->96       |              |
-| [Ben Quadinaros](https://www.giantbomb.com/ben-quadinaros/3005-5165/)                        | <!--M-->39 | <!--M-->40               |  <!--M-->94      |              |
-| [Boles Roor](https://www.giantbomb.com/boles-roor/3005-5178/)                                | <!--M-->33 | <!--M-->34               |  <!--M-->107     |              |
-| [Bozzie Baranta](https://www.giantbomb.com/bozzie-baranta/3005-5199/)                        | <!--M-->31 | <!--M-->32               |  <!--M-->106     |              |
-| ["Bullseye" Navior](https://www.giantbomb.com/bullseye-navior/3005-5111/)                    | <!--M-->45 | <!--M-->46               |  <!--M-->108     |              |
-| [Clegg Holdfast](https://www.giantbomb.com/clegg-holdfast/3005-5128/)                        | <!--M-->25 | <!--M-->26               | <!--M-->97       |              |
+| [Name Character](https://www.giantbomb.com/star-wars-episode-i-racer/3030-13526/characters/) | ModelPod   | Lod 1     | Lod 2 | Lod3 | ModelCharacter | ModForVideo  |
+|----------------------------------------------------------------------------------------------|------------|-----------|-------|------|----------|--------------|
+| [Aldar Beedo](https://www.giantbomb.com/aldar-beedo/3005-5168/)                              | <!--M-->10 | <!--M-->9 | <!--M-->259 | <!--M-->207 | <!--M-->105 |              |
+| Anakin Skywalker                                                                             | <!--M-->0  | <!--M-->2                 | <!--M-->256 | <!--M-->208 | <!--M-->87 | <!--M-->245, <!--M-->153, <!--M-->293   |
+| [Ark "Bumpy" Roose](https://www.giantbomb.com/ark-bumpy-roose/3005-5194/)                    | <!--M-->13 | <!--M-->14               | <!--M-->261 | <!--M-->213 | <!--M-->96        |              |
+| [Ben Quadinaros](https://www.giantbomb.com/ben-quadinaros/3005-5165/)                        | <!--M-->39 | <!--M-->40               | <!--M-->274 | <!--M-->209 |  <!--M-->94       |              |
+| [Boles Roor](https://www.giantbomb.com/boles-roor/3005-5178/)                                | <!--M-->33 | <!--M-->34               | <!--M-->271 | <!--M-->210 |  <!--M-->107      |              |
+| [Bozzie Baranta](https://www.giantbomb.com/bozzie-baranta/3005-5199/)                        | <!--M-->31 | <!--M-->32               | <!--M-->270 | <!--M-->211 |  <!--M-->106      |              |
+| ["Bullseye" Navior](https://www.giantbomb.com/bullseye-navior/3005-5111/)                    | <!--M-->45 | <!--M-->46               | <!--M-->277 | <!--M-->212 |  <!--M-->108      |              |
+| [Clegg Holdfast](https://www.giantbomb.com/clegg-holdfast/3005-5128/)                        | <!--M-->25 | <!--M-->26               | <!--M-->267 | <!--M-->214 | <!--M-->97        |              |
 | [Cy Yunga](https://www.giantbomb.com/cy-yunga/3005-5115/)  ("Bullseye" Navior alternative)   |            |                          |                  |              |
-| [Dud Bolt](https://www.giantbomb.com/dud-bolt/3005-5169/)                                    | <!--M-->21 | <!--M-->22               | <!--M-->98       |              |
-| [Ebe Endocott](https://www.giantbomb.com/ebe-endocott/3005-5121/)                            | <!--M-->19 | <!--M-->20               | <!--M-->95       |              |
-| [Elan Mak](https://www.giantbomb.com/elan-mak/3005-5170/)                                    | <!--M-->27 | <!--M-->28               | <!--M-->100      |              |
-| [Fud Sang](https://www.giantbomb.com/fud-sang/3005-5114/)                                    | <!--M-->37 | <!--M-->38               | <!--M-->102      |              |
-| [Gasgano](https://www.giantbomb.com/gasgano/3005-5162/)                                      | <!--M-->23 | <!--M-->24               | <!--M-->88       |              |
+| [Dud Bolt](https://www.giantbomb.com/dud-bolt/3005-5169/)                                    | <!--M-->21 | <!--M-->22               | <!--M-->265 | <!--M-->215 | <!--M-->98        |              |
+| [Ebe Endocott](https://www.giantbomb.com/ebe-endocott/3005-5121/)                            | <!--M-->19 | <!--M-->20               | <!--M-->264 | <!--M-->216 | <!--M-->95  | <!--M--> | <!--M-->      |              |
+| [Elan Mak](https://www.giantbomb.com/elan-mak/3005-5170/)                                    | <!--M-->27 | <!--M-->28               | <!--M--> 268| <!--M-->217 | <!--M-->100       |              |
+| [Fud Sang](https://www.giantbomb.com/fud-sang/3005-5114/)                                    | <!--M-->37 | <!--M-->38               | <!--M--> 273| <!--M-->218 | <!--M-->102       |              |
+| [Gasgano](https://www.giantbomb.com/gasgano/3005-5162/)                                      | <!--M-->23 | <!--M-->24               | <!--M-->266 | <!--M-->219   | <!--M-->88      |              |
 | [Jinn Reeso](https://www.giantbomb.com/jinn-reeso/3005-5113/) (Mars Guo alternative)         |            |                          |                  |              |
-| [Mars Guo](https://www.giantbomb.com/mars-guo/3005-5125/)                                    | <!--M-->16 | <!--M-->18               | <!--M-->92       |              |
-| [Mawhonic](https://www.giantbomb.com/mawhonic/3005-5164/)                                    | <!--M-->11 | <!--M-->12               | <!--M-->89       |              |
-| [Neva Kee](https://www.giantbomb.com/neva-kee/3005-5132/)                                    | <!--M-->29 | <!--M-->30               | <!--M-->103      |              |
-| [Ody Mandrell](https://www.giantbomb.com/ody-mandrell/3005-5173/)                            | <!--M-->35 | <!--M-->36               | <!--M-->90       |              |
-| [Ratts Tyerell](https://www.giantbomb.com/ratts-tyerell/3005-5197/)                          | <!--M-->7  | <!--M-->8                | <!--M-->93       |              |
-| [Sebulba](https://www.giantbomb.com/sebulba/3005-5161/)                                      | <!--M-->5  | <!--M-->6                | <!--M-->91       | <!--M-->150  |
-| [Slide Paramita](https://www.giantbomb.com/slide-paramita/3005-5112/)                        | <!--M-->41 | <!--M-->42               | <!--M-->104      |              |
-| [Teemto Pagalies](https://www.giantbomb.com/teemto-pagalies/3005-5176/)                      | <!--M-->3  | <!--M-->4                | <!--M-->86       |              |
-| [Toy Dampner](https://www.giantbomb.com/toy-dampner/3005-5200/)                              | <!--M-->43 | <!--M-->44               | <!--M-->101      |              |
-| [Wan Sandage](https://www.giantbomb.com/wan-sandage/3005-5181/)                              | <!--M-->15 | <!--M-->17               | <!--M-->99       |              |
-
-Series Lod 2: from <!--M-->207 to <!--M-->229
-
-Series Lod 3: from <!--M-->254 to <!--M-->277
+| [Mars Guo](https://www.giantbomb.com/mars-guo/3005-5125/)                                    | <!--M-->16 | <!--M-->18               | <!--M-->263 | <!--M-->221  | <!--M-->92       |              |
+| [Mawhonic](https://www.giantbomb.com/mawhonic/3005-5164/)                                    | <!--M-->11 | <!--M-->12               | <!--M-->260 | <!--M-->222 | <!--M-->89       |              |
+| [Neva Kee](https://www.giantbomb.com/neva-kee/3005-5132/)                                    | <!--M-->29 | <!--M-->30               | <!--M-->269 | <!--M-->223 | <!--M-->103       |              |
+| [Ody Mandrell](https://www.giantbomb.com/ody-mandrell/3005-5173/)                            | <!--M-->35 | <!--M-->36               | <!--M-->272 | <!--M-->224 | <!--M-->90       |              |
+| [Ratts Tyerell](https://www.giantbomb.com/ratts-tyerell/3005-5197/)                          | <!--M-->7  | <!--M-->8                | <!--M-->258 | <!--M-->220  | <!--M-->93       |              |
+| [Sebulba](https://www.giantbomb.com/sebulba/3005-5161/)                                      | <!--M-->5  | <!--M-->6                | <!--M-->255 | <!--M-->225  | <!--M-->91       | <!--M-->150  |
+| [Slide Paramita](https://www.giantbomb.com/slide-paramita/3005-5112/)                        | <!--M-->41 | <!--M-->42               | <!--M-->275 | <!--M-->226 | <!--M-->104      |              |
+| [Teemto Pagalies](https://www.giantbomb.com/teemto-pagalies/3005-5176/)                      | <!--M-->3  | <!--M-->4                 | <!--M-->257 | <!--M-->227  | <!--M-->86      |              |
+| [Toy Dampner](https://www.giantbomb.com/toy-dampner/3005-5200/)                              | <!--M-->43 | <!--M-->44                | <!--M-->276 | <!--M-->228 | <!--M-->101     |              |
+| [Wan Sandage](https://www.giantbomb.com/wan-sandage/3005-5181/)                              | <!--M-->15 | <!--M-->17                | <!--M-->262 | <!--M-->229 | <!--M-->99       |              |
 
 Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 
