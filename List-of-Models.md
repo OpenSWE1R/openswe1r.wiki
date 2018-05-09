@@ -305,4 +305,6 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 | for explosion (for who)| <!--M-->307 |            |
 | for explosion (for who)| <!--M-->309 |            |
 | for explosion (for who)| <!--M-->311 |            |
+| for explosion (notPod)| <!--M-->254 | <img src="https://i.imgur.com/Ajyj9mJ.jpg" width="250">         |
+
 
