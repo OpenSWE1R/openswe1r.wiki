@@ -50,7 +50,7 @@ This is a list of models found in the Windows version of the game.
 
 # Characters / Pods
 
-| [Name Character](https://www.giantbomb.com/star-wars-episode-i-racer/3030-13526/characters/) | ModelPod   | Lod 1     | Lod 2 | Lod3 | ModelCharacter | ModForVideo  |
+| [Name Character](https://www.giantbomb.com/star-wars-episode-i-racer/3030-13526/characters/) | ModelPod   | Lod1     | Lod2 | Lod3 | ModelCharacter | ModForVideo  |
 |----------------------------------------------------------------------------------------------|------------|-----------|-------|------|----------|--------------|
 | [Aldar Beedo](https://www.giantbomb.com/aldar-beedo/3005-5168/)                              | <!--M-->10 | <!--M-->9 | <!--M-->259 | <!--M-->207 | <!--M-->105 |              |
 | Anakin Skywalker                                                                             | <!--M-->0  | <!--M-->2                 | <!--M-->256 | <!--M-->208 | <!--M-->87 | <!--M-->245, <!--M-->153, <!--M-->293   |
