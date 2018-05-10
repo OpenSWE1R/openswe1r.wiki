@@ -1,11 +1,11 @@
-# API documentation
+# API Documentation
 
 * [A3D 3.0 API Reference Guide](http://www.worknd.ru/a3d30ref.pdf)
 * [A3D include files](https://github.com/docbrown/3dml/tree/master/3dml/A3D)
 * [A3D include files](http://www.codelooker.com/codec/9642SDISoundDeviceInterface/ia3dapi.h.html)
 * [I-FORCE documentation](http://contents.driverguide.com/content.php?id=137120&path=IFORCE.TXT&t=1)
 
-# Related projects and documentation
+# Related Projects and Documentation
 
 * [swe1r-tools](https://github.com/OpenSWE1R/swe1r-tools) (various tools to work with the game files)
 * [Sw_Racer](https://github.com/Olganix/Sw_Racer/) by Olganix (functional tools to work with the modelblock)
@@ -15,3 +15,9 @@
 * [N64 Widescreen hack](https://github.com/PeterLemon/N64/tree/master/Hack/Widescreen/Star%20Wars%20Episode%20I%20-%20Racer) by PeterLemon
 * [The Cutting Room Floor about SWE1R N64](https://tcrf.net/Star_Wars_Episode_I:_Racer_(Nintendo_64))
 * [The Cutting Room Floor about SWE1R DC](https://tcrf.net/Star_Wars_Episode_I:_Racer_(Dreamcast))
+
+# Other Communities
+
+* [Star Wars Episode 1: Racer Discord](https://discord.gg/28vrDPM)
+* [GOG.com forums](https://www.gog.com/forum/star_wars_episode_i_racer)
+* [Speedrun.com](https://www.speedrun.com/swe1r/thread/v1fca) (including Discord community)
