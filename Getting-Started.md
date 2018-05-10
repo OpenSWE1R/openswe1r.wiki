@@ -1,12 +1,24 @@
-Here is how to get started with OpenSWE1R development using the Star Wars: Episode 1 Racer demo or disc version.
-The demo can be downloaded for free. Follow the instructions for the demo version for more information.
+Here is how to get started with using OpenSWE1R from a fresh game installation.
 
-## Option 1: Installing the demo version
+If you don't own the game, you can download the demo version for free. Follow the instructions for the demo version for more information.
+
+You should have a working installation of OpenSWE1R afterwards.
+
+---
+
+**Table of contents**
+
+- [Option 1: Installing the demo version](#option-1-installing-the-demo-version)
+- [Option 2: Installing from disc](#option-2-installing-from-disc)
+- [Option 3: Installing from GOG.com](#option-3-installing-from-gogcom)
+
+---
+
+## Option 1: Installing the demo version <img align="right" width="50px" height="50px" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Incomplete-document.svg" alt="Demo">
 
 1. Follow the [[Build Instructions]] to build OpenSWE1R for your platform.
 
-2. Acquire the Windows webdemo installer ("racerdemo.exe") and copy it to your "build/" folder.
-[[Webdemo download links can be found here|Game Versions]]. Its md5sum should be `f5c003fa7f7f6b0dc4b10f5e1d89c293`.
+2. [[Download an installer ("racerdemo.exe") for the Windows webdemo version|Game Versions]] and copy it to your "build/" folder. Its md5sum should be `f5c003fa7f7f6b0dc4b10f5e1d89c293`.
 
 3. Find "cabextract" for your platform.
 It is available on most platforms package manager, but [can also be downloaded from its official website](https://www.cabextract.org.uk/).
@@ -17,7 +29,7 @@ It is available on most platforms package manager, but [can also be downloaded f
 
 6. Run your previously built "openswe1r" binary to start the game.
 
-## Option 2: Installing from disc
+## Option 2: Installing from disc <img align="right" width="50px" height="50px" src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Etiquette_cd-rom_01.svg" alt="Disc">
 
 1. Follow the [[Build Instructions]] to build OpenSWE1R for your platform.
 
@@ -31,13 +43,13 @@ It is available on most platforms package manager, but [can also be downloaded f
 
 5. Run your previously built "openswe1r" binary to start the game.
 
-## Option 3: Installing from gog.com
+## Option 3: Installing from GOG.com <img align="right" width="50px" height="50px" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Gog-logo-2014.svg" alt="GOG.com">
 
-*This is currently experimental!*
+*This is currently experimental! Please follow issue [#142](https://github.com/OpenSWE1R/openswe1r/issues/142) for the latest compatibility information*
 
 1. Follow the [[Build Instructions]] to build OpenSWE1R for your platform.
 
-2. Buy and download your [game files from gog.com](https://www.gog.com/game/star_wars_episode_i_racer).
+2. Buy and download your [game files from GOG.com](https://www.gog.com/game/star_wars_episode_i_racer).
 
 3. Clone our modified innoextract repository and check out the correct branch, then build it:
     ```
@@ -56,21 +68,17 @@ It is available on most platforms package manager, but [can also be downloaded f
     ```
     The `-d out` specifies the subdirectory into which to unpack the files, and is entirely optional.
 
-    Change into the game's root directory (e.g. `cd out` if you used the `-d out` option above) and run the following commands:
+5. Change into the game's root directory (e.g. `cd out` if you used the `-d out` option above) and run the following commands:
+
+    *(for Windows: use `copy` instead of `cp -r`)*
 
     ```
     cp -r __support/save/* ./
     cp -r app/save/* ./
     ```
 
-    *(for Windows: use `copy` instead of `cp -r`)*
+6. Move the "data/" folder and "swep1rcr.exe" to your to your "build/" folder.
 
-5. Move the "data/" folder and "swep1rcr.exe" to your to your "build/" folder.
+7. You don't need any other of the GOG.com files anymore, so they can be deleted.
 
-6. You don't need any other of the gog.com files anymore, so they can be deleted.
-
-7. Run your previously built "openswe1r" binary to start the game. (FIXME: This step is broken because gog.com broke the CD check)
-
----
-
-You should have a working installation of OpenSWE1R now. You can confirm which version of the game you have by looking at [[Game Versions]].
+8. Run your previously built "openswe1r" binary to start the game.
