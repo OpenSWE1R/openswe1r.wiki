@@ -9,7 +9,7 @@ This article will have to be restructured in the future.
 OpenSWE1R is currently developed with the Windows patch version `d86d5d03638c24ab6279f24079825794`.
 Development will soon shift to the Windows demo version `fbcf93e8c9923e3539ae0cd1b56dbd6b`
 
-# Windows <img align="right" width="50px" height="50px" src="http://www.unicorn-engine.org/images/windows.png" alt="Windows">
+# Windows <img align="right" width="50px" height="50px" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Windows_Logo_1995.svg" alt="Windows">
 
 There are different versions of this game.
 
