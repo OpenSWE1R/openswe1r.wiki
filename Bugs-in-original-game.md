@@ -1,6 +1,6 @@
 There are some known bugs in the original game:
 
-## Engine
+## swep1rcr.exe
 
 * Audio streaming thread and main thread access the same data, but are not synchronized (Fixed in GOG.com 1.0)
 * The original game only supports up to 64 display modes, anything after that is ignored; that is not enough for modern systems (patched in GOG.com 1.0 hotfix2).
@@ -20,9 +20,6 @@ There are some known bugs in the original game:
 * [Best times are not saved on fast PCs](https://www.speedrun.com/swe1r/thread/fsvab)  (Maybe fixed in 1.1?) <!-- JFR: I hear people claiming GOG.com fixed this - but they probably didn't -->
 * [Various issues at high framerates](https://www.speedrun.com/swe1r/thread/kel5z)
 * Texture filter which (probably) should only invert color (and preserve alpha) always sets alpha to 0xF (100%)
-
-## Game logic
-
 *  [If your pod got damaged on the last race you can’t repair your parts for the rest of the game](https://www.reddit.com/r/Games/comments/8ga1kp/star_wars_episode_i_racer_now_available_on_gogcom/dyaf5sz/).
 
 ## Courses
