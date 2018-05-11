@@ -3,6 +3,7 @@ There are some known bugs in the original game:
 ## Engine
 
 * The original game only supports up to 64 display modes, anything after that is ignored; that is not enough for modern systems (patched in GOG.com 1.0 hotfix2).
+* Limited set of supported display modes (there's a filter, in addition to limiting to 64 supported modes) at only 1 (?) aspect ratio.
 * Level of detail for models reduces too quickly for high resolutions.
 * The engine exhaust fire is not visible for AI pods.
 * The magbeam of the AI is black.
@@ -15,7 +16,7 @@ There are some known bugs in the original game:
 * When one engine exploded, the other one is shown inside out (bad culling)
 * Sometimes re-spawns you directly infront of an obstacle you can't pass because you can't even accelerate enough
 * "Lens flares" and "Smoke and dust" will silently be disabled if they are not supported on the system, no warning/error is emitted
-* [Best times are not saved on fast PCs](https://www.speedrun.com/swe1r/thread/fsvab)
+* [Best times are not saved on fast PCs](https://www.speedrun.com/swe1r/thread/fsvab)  (Maybe fixed in 1.1?) <!-- JFR: I hear people claiming GOG.com fixed this - but they probably didn't -->
 * [Various issues at high framerates](https://www.speedrun.com/swe1r/thread/kel5z)
 * Texture filter which (probably) should only invert color (and preserve alpha) always sets alpha to 0xF (100%)
 
