@@ -22,7 +22,7 @@ The name in the table is shown as displayed by this debug feature.
 | 0x2000 | Lava | |
 | 0x4000 | Fall | Lets the podracer explode on collision |
 | 0x8000 | Soft | |
-| 0x10000 | NRSp | | Used in the crane on Ord Ibana. Maybe something like "Not reachable, special"? |
+| 0x10000 | NRSp | Used in the crane on Ord Ibana. Maybe something like "Not reachable, special"? |
 | 0x20000 | Flat | |
 | 0x40000 | | |
 | 0x80000 | | |
