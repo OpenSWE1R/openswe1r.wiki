@@ -8,16 +8,16 @@ The name in the table is shown as displayed by this debug feature.
 |---|---|---|
 | 0x1 | ZOn | Turns on the vertical control (anti-gravity tubes) |
 | 0x2 | ZOff | Turns off the vertical control (anti-gravity tubes) |
-| 0x4 | Fast | Add 200 forward speed? |
+| 0x4 | Fast | Add 200 forward speed |
 | 0x8 | Slow | |
 | 0x10 | Swst | |
-| 0x20 | Slip |
+| 0x20 | Slip | Used on ice |
 | 0x40 | Dust | |
-| 0x80 | Snow |
+| 0x80 | Snow | |
 | 0x100 | Wet | |
 | 0x200 | Ruff | |
 | 0x400 | Swmp | |
-| 0x800 | NSnw | |
+| 0x800 | NSnw | Probably "No Snow". Used in tunnels to avoid snow from appearing |
 | 0x1000 | Mirr | Enables rendering of the reflection below the track |
 | 0x2000 | Lava | |
 | 0x4000 | Fall | Lets the podracer explode on collision |
