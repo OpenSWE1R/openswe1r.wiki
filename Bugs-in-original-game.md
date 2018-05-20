@@ -2,6 +2,7 @@ There are some known bugs in the original game:
 
 ## swep1rcr.exe
 
+* Skipping the intro cutscene by pressing enter will prevent a boost-start from working, as the game considers it an early start. The issue does not happen when skipping the cutscene with <kbd>Space</kbd> or <kbd>Esc</kbd>
 * Audio streaming thread and main thread access the same data, but are not synchronized (Fixed in GOG.com 1.0)
 * The original game only supports up to 64 display modes, anything after that is ignored; that is not enough for modern systems (patched in GOG.com 1.0 hotfix2).
 * Limited set of supported display modes (there's a filter, in addition to limiting to 64 supported modes) at only 1 (?) aspect ratio.
