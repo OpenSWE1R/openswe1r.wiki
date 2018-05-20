@@ -53,7 +53,7 @@ This is a list of models found in the Windows version of the game.
 | [Name Character](https://www.giantbomb.com/star-wars-episode-i-racer/3030-13526/characters/) | ModelPod   | Lod1     | Lod2 | Lod3 | ModelCharacter | ModForVideo  |
 |----------------------------------------------------------------------------------------------|------------|-----------|-------|------|----------|--------------|
 | [Aldar Beedo](https://www.giantbomb.com/aldar-beedo/3005-5168/)                              | <!--M-->10 | <!--M-->9 | <!--M-->259 | <!--M-->207 | <!--M-->105 |              |
-| Anakin Skywalker                                                                             | <!--M-->0  | <!--M-->2                 | <!--M-->256 | <!--M-->208 | <!--M-->87 | <!--M-->245, <!--M-->153, <!--M-->293   |
+| Anakin Skywalker                                                                             | <!--M-->0  | <!--M-->2                 | <!--M-->256 | <!--M-->208 | <!--M-->87 | <!--M-->153, <!--M-->293   |
 | [Ark "Bumpy" Roose](https://www.giantbomb.com/ark-bumpy-roose/3005-5194/)                    | <!--M-->13 | <!--M-->14               | <!--M-->261 | <!--M-->213 | <!--M-->96        |              |
 | [Ben Quadinaros](https://www.giantbomb.com/ben-quadinaros/3005-5165/)                        | <!--M-->39 | <!--M-->40               | <!--M-->274 | <!--M-->209 |  <!--M-->94       |              |
 | [Boles Roor](https://www.giantbomb.com/boles-roor/3005-5178/)                                | <!--M-->33 | <!--M-->34               | <!--M-->271 | <!--M-->210 |  <!--M-->107      |              |
@@ -225,6 +225,7 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 | JarJarBinks            | <!--M-->246 |
 | Jawas                  | <!--M-->247 |
 | R2D2                   | <!--M-->248 |
+| Anakin                 | <!--M-->245 |
 | Qui_Gon_Jinn           | <!--M-->319 |
 
 ### Garage
