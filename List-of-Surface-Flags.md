@@ -22,7 +22,7 @@ The name in the table is shown as displayed by this debug feature.
 | 0x2000 | Lava | |
 | 0x4000 | Fall | Lets the podracer explode on collision |
 | 0x8000 | Soft | |
-| 0x10000 | NRSp | Used in the crane on Ord Ibana. Maybe something like "Not reachable, special"? |
+| 0x10000 | NRSp | Probably stands for "No Respawn" and indicates that a podracer should not respawn here. Used in pits or shortly before jumps |
 | 0x20000 | Flat | |
 | 0x40000 | | |
 | 0x80000 | | |
