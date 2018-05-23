@@ -1,6 +1,31 @@
 Temporary article, might be moved or deleted in the future.
 It's incomplete and possibly incorrect.
 
+# Engine notes
+
+Filenames for `assert()` reveal some names.
+Example: "D:\devel.QA5\pc_gnome\SpecPlat\rdroid_gnome\Jones3D\Libs\Std\Win95\stdDisplay.c"
+
+## gnome
+
+Possibly a codename for SWE1R?
+
+## r_droid
+
+This might stand for "renderdroid"?
+
+## Jones3D
+
+This probably refers to the engine used for ["Indiana Jones and the Infernal Machine"](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Infernal_Machine). That games binary is called "JONES3D.EXE"
+
+## elf
+
+A lot of the original source code filenames start with "elf". We are not sure what this stands for.
+
+## Sith Engine
+
+The "data/default.mat" file is in a [Sith Engine file](https://en.wikipedia.org/wiki/Sith_(game_engine)) format as seen in ["Star Wars: Jedi Knight - Dark Forces II"](https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II)
+
 # Model chunks
 
 | Name | Description |
