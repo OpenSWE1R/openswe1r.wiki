@@ -1,8 +1,9 @@
 The following command line arguments are supported by the original game.  
 *Command line arguments are not supported in OpenSWE1R. See [issue #50](https://github.com/OpenSWE1R/openswe1r/issues/50)*
 
-All possible arguments in one line:  
-`> SWEP1RCR.EXE \[-i\] \[-v\] \[-nut x\] \[-s\] \[+3DImpacts\] \[-d <float number>\] \[-r <float number>\]`
+All possible arguments in one line (order is ignored):
+
+`> SWEP1RCR.EXE [-i] [-v] [-nut x] [-s] [+3DImpacts] [-d <float number>] [-r <float number>]`
 
 ---
 
