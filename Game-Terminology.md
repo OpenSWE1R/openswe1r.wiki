@@ -3,8 +3,13 @@ It's incomplete and possibly incorrect.
 
 # Engine notes
 
-Filenames for `assert()` reveal some names.
-Example: "D:\devel.QA5\pc_gnome\SpecPlat\rdroid_gnome\Jones3D\Libs\Std\Win95\stdDisplay.c"
+We do know that the game is related to the Sith Engine.
+
+Furthermore, filenames for `assert()` reveal some terms. Example: "D:\devel.QA5\pc_gnome\SpecPlat\rdroid_gnome\Jones3D\Libs\Std\Win95\stdDisplay.c"
+
+## Sith Engine
+
+The "data/default.mat" file is in a [Sith Engine file](https://en.wikipedia.org/wiki/Sith_(game_engine)) format as seen in ["Star Wars: Jedi Knight - Dark Forces II"](https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II)
 
 ## gnome
 
@@ -12,19 +17,19 @@ Possibly a codename for SWE1R?
 
 ## r_droid
 
-This might stand for "renderdroid"?
+This probably stands for "RenderDroid" [as claimed by this website in the "ENGINE FEATURES" section](http://members.tripod.com/pimp_daddy14/jedi.html); according to the same website section, this is the 3D renderer engine of the game.
+[This interview also confirms the name to stand for "Renderdroid"](https://www.grimfandango.net/features/interviews/interview-with-bret-mogilefsky-2).
 
 ## Jones3D
 
 This probably refers to the engine used for ["Indiana Jones and the Infernal Machine"](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Infernal_Machine). That games binary is called "JONES3D.EXE"
 
+[The interview from the previous section also confirms inclusion of the previously mentioned r_droid in "Indiana Jones and the Infernal Machine" and a stronger relation to "Jedi Knight" than "Grim Fandango" and "Escape from Monkey Island"](https://www.grimfandango.net/features/interviews/interview-with-bret-mogilefsky-2).
+This suggests that out of the games from the era, "Indiana Jones and the Infernal Machine" is probably the closest to the engine in SWE1R.
+
 ## elf
 
 A lot of the original source code filenames start with "elf". We are not sure what this stands for.
-
-## Sith Engine
-
-The "data/default.mat" file is in a [Sith Engine file](https://en.wikipedia.org/wiki/Sith_(game_engine)) format as seen in ["Star Wars: Jedi Knight - Dark Forces II"](https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II)
 
 # Model chunks
 
