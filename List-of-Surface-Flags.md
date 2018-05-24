@@ -20,7 +20,7 @@ The name in the table is shown as displayed by this debug feature.
 | 0x800 | NSnw | Probably "No Snow". Used in tunnels to avoid snow from appearing |
 | 0x1000 | Mirr | Enables rendering of the reflection below the track |
 | 0x2000 | Lava | |
-| 0x4000 | Fall | Lets the podracer explode on collision |
+| 0x4000 | Fall | Lets the podracer explode on collision. *In Z-mode, it will immediately kill you, even in the air.* |
 | 0x8000 | Soft | |
 | 0x10000 | NRSp | Probably stands for "No Respawn" and indicates that a podracer should not respawn here. Used in pits or shortly before jumps |
 | 0x20000 | Flat | |
