@@ -41,6 +41,8 @@ _NOTE:_ This switch will only function properly if you have an Aureal 3D or Soun
 The bigger this number the faster the sounds will become quieter as they move away from you. 0.1 is the default.
 All 3D-Spatialized sounds will play at the same volume and will not be attenuated by distance." \[0\]  
 
+> \[0\] File "Install/readme.txt" on the PC installation disc."  
+
 ---
 
 ### Undocumented
@@ -54,7 +56,4 @@ Relates to the "FullScreen" registry key. Influences graphical initialization. \
 #### -snafu
 Discards all other given arguments. If another bit is set in the executables data is also set, it displays a debugging HUD that displays FPS and a 3 to 4 digit number, possibly something like faces or vertices count. \[1\]  
 
----
-
-> \[0\] File "Install/readme.txt" on the PC installation disc."  
 > \[1\] Reverse engineering results. Precise details will follow.  
