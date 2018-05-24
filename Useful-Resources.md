@@ -13,12 +13,9 @@
 * [swep1rcr-fix](https://github.com/ph4nt0m/swep1rcr-fix) by ph4nt0m (DirectX hook to address lack of z-clear)
 * [N64 High-Definition hack](https://github.com/PeterLemon/N64/tree/master/Hack/High%20Definition/Star%20Wars%20Episode%20I%20-%20Racer) by PeterLemon
 * [N64 Widescreen hack](https://github.com/PeterLemon/N64/tree/master/Hack/Widescreen/Star%20Wars%20Episode%20I%20-%20Racer) by PeterLemon
+* [Podracer handling statistics](https://docs.google.com/spreadsheets/d/1wZHRtJj4cwPrnzPsaRHf1QMlhBLRIODayRAvwrhS3AI/edit?usp=sharing) and [explanations](https://docs.google.com/document/d/1ofDv0WmoppJiEuhGFbh-OssXCPrpKH5KaMshSIr4zOA/edit?usp=sharing) by JBurn
 * [The Cutting Room Floor about SWE1R N64](https://tcrf.net/Star_Wars_Episode_I:_Racer_(Nintendo_64))
 * [The Cutting Room Floor about SWE1R DC](https://tcrf.net/Star_Wars_Episode_I:_Racer_(Dreamcast))
-
-# Miscellaneous
-
-* [Podracer handling statistics](https://docs.google.com/spreadsheets/d/1wZHRtJj4cwPrnzPsaRHf1QMlhBLRIODayRAvwrhS3AI/edit?usp=sharing) and [explanations](https://docs.google.com/document/d/1ofDv0WmoppJiEuhGFbh-OssXCPrpKH5KaMshSIr4zOA/edit?usp=sharing) by JBurn
 
 # Other Communities
 
