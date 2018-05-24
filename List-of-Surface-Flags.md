@@ -1,6 +1,8 @@
-These flags determine the reaction of the vehicle with surfaces.  
-A surface can have zero or more flags set.
-  
+A surface can have zero or more surface flags set.
+
+These flags determine the reaction of the vehicle with surfaces. It is not yet known when exactly each of these attributes affects the podracer (on contact, on hover, in air, etc.) or which surface is chosen (below podracer, closest to podracer, etc.).
+
+
 This turns on a string display near the "repair" text:  
 `(gdb) set *(uint32_t*)Memory(0x50C88C)=1`
   
