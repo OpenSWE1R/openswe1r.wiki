@@ -266,38 +266,38 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 
 | Name                   | Model     | screenshot |
 |------------------------|-----------|------------|
-|                        | <!--M-->47 | <img src="https://i.imgur.com/88FBKIE.jpg" width="250"> |
-|                        | <!--M-->55 | <img src="https://i.imgur.com/wZoA8Vi.jpg" width="250"> |
-|                        | <!--M-->56 | <img src="https://i.imgur.com/HZr3U6V.jpg" width="250"> |
-|                        | <!--M-->57 | <img src="https://i.imgur.com/iz7ntcZ.jpg" width="250"> |
-|                        | <!--M-->58 | <img src="https://i.imgur.com/0zRiY7a.jpg" width="250"> |
-|                        | <!--M-->59 | <img src="https://i.imgur.com/9B3WCwx.jpg" width="250"> |
-|                        | <!--M-->61 | <img src="https://i.imgur.com/4IE7D6F.jpg" width="250"> |
-|                        | <!--M-->62 | <img src="https://i.imgur.com/Et92A6a.jpg" width="250"> |
-|                        | <!--M-->63 | <img src="https://i.imgur.com/lqxQ9FF.jpg" width="250"> |
-|                        | <!--M-->65 | <img src="https://i.imgur.com/ywkqiPx.jpg" width="250"> |
-|                        | <!--M-->66 | <img src="https://i.imgur.com/CGEUMyD.jpg" width="250"> |
-|                        | <!--M-->67 | <img src="https://i.imgur.com/PtY4NJr.jpg" width="250"> |
+| Aquilaris Vehicle      | <!--M-->47 | <img src="https://i.imgur.com/88FBKIE.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->55 | <img src="https://i.imgur.com/wZoA8Vi.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->56 | <img src="https://i.imgur.com/HZr3U6V.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->57 | <img src="https://i.imgur.com/iz7ntcZ.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->58 | <img src="https://i.imgur.com/0zRiY7a.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->59 | <img src="https://i.imgur.com/9B3WCwx.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->61 | <img src="https://i.imgur.com/4IE7D6F.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->62 | <img src="https://i.imgur.com/Et92A6a.jpg" width="250"> |
+| Upgrade (no upgrade stats)  | <!--M-->63 | <img src="https://i.imgur.com/lqxQ9FF.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->65 | <img src="https://i.imgur.com/ywkqiPx.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->66 | <img src="https://i.imgur.com/CGEUMyD.jpg" width="250"> |
+| Upgrade (no upgrade stats) | <!--M-->67 | <img src="https://i.imgur.com/PtY4NJr.jpg" width="250"> |
 | plane For Garage's Robot Fly | <!--M-->70 | <img src="https://i.imgur.com/7vIHziL.jpg" width="250"> |
 |                        | <!--M-->72 | <img src="https://i.imgur.com/jMRl4Na.jpg" width="250"> |
 |                        | <!--M-->73 | <img src="https://i.imgur.com/G5Me2vx.jpg" width="250"> |
 |                        | <!--M-->74 | <img src="https://i.imgur.com/mUGDp1S.jpg" width="250"> |
 |                        | <!--M-->75 | <img src="https://i.imgur.com/k8nND2J.jpg" width="250"> |
-|                        | <!--M-->113 | <img src="https://i.imgur.com/RMMxz5E.jpg" width="250"> |
+| Jabba                  | <!--M-->113 | <img src="https://i.imgur.com/RMMxz5E.jpg" width="250"> |
 |                        | <!--M-->114 | <img src="https://i.imgur.com/Pg6XrU9.jpg" width="250"> |
-|                        | <!--M-->120 | <img src="https://i.imgur.com/TCtA5Ct.jpg" width="250"> |
+| Trugut                 | <!--M-->120 | <img src="https://i.imgur.com/TCtA5Ct.jpg" width="250"> |
 | Mon Gazza Flag support | <!--M-->124 | <img src="https://i.imgur.com/ijECSqy.jpg" width="250"> |
-|                        | <!--M-->147 | <img src="https://i.imgur.com/oACXMqM.jpg" width="250"> |
-|                        | <!--M-->176 | <img src="https://i.imgur.com/v1YXjvW.jpg" width="250"> |
+| Ball For Explosion     | <!--M-->147 | <img src="https://i.imgur.com/oACXMqM.jpg" width="250"> |
+| For video              | <!--M-->155 |            |
+| AndoPrime IceStub      | <!--M-->176 | <img src="https://i.imgur.com/v1YXjvW.jpg" width="250"> |
 |                        | <!--M-->313 | <img src="https://i.imgur.com/FsgIYY5.jpg" width="250"> |
 |                        | <!--M-->314 | <img src="https://i.imgur.com/keEIzyZ.jpg" width="250"> |
 |                        | <!--M-->321 | <img src="https://i.imgur.com/Dj9lEhV.jpg" width="250"> |
-| PartOfStageForVideo    | <!--M-->285 | <img src="https://i.imgur.com/XAm1bCL.jpg" width="250"> |
+| Part Of  Oovo_Iv ForVideo    | <!--M-->285 | <img src="https://i.imgur.com/XAm1bCL.jpg" width="250"> |
 | Baroonda's  Beach Animatedsea | <!--M-->297 | <img src="https://i.imgur.com/bC8PD9g.jpg" width="250"> |
 | texturedCircle         | <!--M-->151 | <img src="https://i.imgur.com/1zyTzke.jpg" width="250"> |
 | texturedCircle         | <!--M-->320 | <img src="https://i.imgur.com/LIOl25w.jpg" width="250"> |
 | for explosion AnakinPod| <!--M-->318 |            |
-| for explosion (for who)| <!--M-->155 |            |
 | for explosion (for who)| <!--M-->251 |            |
 | for explosion (for who)| <!--M-->252 |            |
 | for explosion (for who)| <!--M-->295 |            |
@@ -306,6 +306,6 @@ Series Lod ForVideo : from <!--M-->298 to <!--M-->303
 | for explosion (for who)| <!--M-->307 |            |
 | for explosion (for who)| <!--M-->309 |            |
 | for explosion (for who)| <!--M-->311 |            |
-| for explosion (notPod)| <!--M-->254 | <img src="https://i.imgur.com/Ajyj9mJ.jpg" width="250">         |
+| For Ice Explosion| <!--M-->254 | <img src="https://i.imgur.com/Ajyj9mJ.jpg" width="250">         |
 
 
