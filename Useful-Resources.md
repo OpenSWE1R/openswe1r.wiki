@@ -20,5 +20,5 @@
 # Other Communities
 
 * [Star Wars Episode 1: Racer Discord](https://discord.gg/28vrDPM)
-* [GOG.com forums](https://www.gog.com/forum/star_wars_episode_i_racer)
-* [Speedrun.com](https://www.speedrun.com/swe1r/thread/v1fca) (including Discord community)
+* [GOG.com forums SWE1R section](https://www.gog.com/forum/star_wars_episode_i_racer)
+* [Speedrun.com SWE1R section](https://www.speedrun.com/swe1r)
