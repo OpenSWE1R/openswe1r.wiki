@@ -82,6 +82,11 @@ msbuild msvc_build/openswe1r.sln
 
 Make sure you have [MSYS2 installed as explained on the official website](http://www.msys2.org/). Please make sure to also update your installation using pacman after going through the graphical setup. This is also explained on the website, but often ignored by users.
 
+Once you have finished the installation of MSYS2, you can close the default MSYS2 Shell.
+The MSYS2 Shell will not work for the following steps.
+Instead, you have to open a MINGW32 Shell (for x86 builds) or MINGW64 Shell (for x64 builds) to do the following steps.
+These MINGW Shells are also included with MSYS2 and are available from your Windows Start menu.
+
 **Install dependencies**
 
 **x86:**
@@ -91,9 +96,9 @@ cd unicorn
 wget https://raw.githubusercontent.com/Alexpux/MINGW-packages/master/mingw-w64-unicorn/PKGBUILD
 MINGW_INSTALLS=mingw32 makepkg-mingw -sLf -i
 cd ..
-pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-glew mingw-w64-i686-openal mingw-w64-i686-enet
+pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-glew mingw-w64-i686-openal mingw-w64-i686-enet mingw-w64-i686-cmake
 ```
-**x64: For MSYS2 install use the MinGW 64-bit shell**
+**x64:**
 ```
 mkdir unicorn
 cd unicorn
