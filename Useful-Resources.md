@@ -11,6 +11,7 @@
 * [Sw_Racer](https://github.com/Olganix/Sw_Racer/) by Olganix (functional tools to work with the modelblock)
 * [RacerTools](https://github.com/Jisti007/RacerTools) by Jisti007 (trainer for speedrunning)
 * [swep1rcr-fix](https://github.com/ph4nt0m/swep1rcr-fix) by ph4nt0m (DirectX hook to address lack of z-clear)
+* [swe1r-patcher](https://github.com/JayFoxRox/swe1r-patcher) by JayFoxRox (small enhancements for swep1rcr.exe)
 * [N64 High-Definition hack](https://github.com/PeterLemon/N64/tree/master/Hack/High%20Definition/Star%20Wars%20Episode%20I%20-%20Racer) by PeterLemon
 * [N64 Widescreen hack](https://github.com/PeterLemon/N64/tree/master/Hack/Widescreen/Star%20Wars%20Episode%20I%20-%20Racer) by PeterLemon
 * [Podracer handling statistics](https://docs.google.com/spreadsheets/d/1wZHRtJj4cwPrnzPsaRHf1QMlhBLRIODayRAvwrhS3AI/edit?usp=sharing) and [explanations](https://docs.google.com/document/d/1ofDv0WmoppJiEuhGFbh-OssXCPrpKH5KaMshSIr4zOA/edit?usp=sharing) by JBurn
