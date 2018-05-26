@@ -84,23 +84,23 @@ Make sure you have [MSYS2 installed as explained on the official website](http:/
 
 **Install dependencies**
 
-**x86:**
+**x86: Use the MinGW 32-bit shell**
 ```
 mkdir unicorn
 cd unicorn
 wget https://raw.githubusercontent.com/Alexpux/MINGW-packages/master/mingw-w64-unicorn/PKGBUILD
 MINGW_INSTALLS=mingw32 makepkg-mingw -sLf -i
 cd ..
-pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-glew mingw-w64-i686-openal mingw-w64-i686-enet
+pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-glew mingw-w64-i686-openal mingw-w64-i686-enet mingw-w64-i686-cmake 
 ```
-**x64:**
+**x64: Use the MinGW 64-bit shell**
 ```
 mkdir unicorn
 cd unicorn
 wget https://raw.githubusercontent.com/Alexpux/MINGW-packages/master/mingw-w64-unicorn/PKGBUILD
 MINGW_INSTALLS=mingw64 makepkg-mingw -sLf -i
 cd ..
-pacman -S mingw-w64-x86_64-SDL2 mingw-w64-x86_64-glew mingw-w64-x86_64-openal mingw-w64-x86_64-enet
+pacman -S mingw-w64-x86_64-SDL2 mingw-w64-x86_64-glew mingw-w64-x86_64-openal mingw-w64-x86_64-enet mingw-w64-x86_64-cmake
 ```
 
 **Generate build files**
