@@ -9,6 +9,7 @@
 
 * [swe1r-tools](https://github.com/OpenSWE1R/swe1r-tools) (various tools to work with the game files)
 * [Sw_Racer](https://github.com/Olganix/Sw_Racer/) by Olganix (functional tools to work with the modelblock)
+* [SWE1R.Assets](https://github.com/akopetsch/SWE1R.Assets) by akopetsch (library and tools to access game assets)
 * [RacerTools](https://github.com/Jisti007/RacerTools) by Jisti007 (trainer for speedrunning)
 * [swep1rcr-fix](https://github.com/ph4nt0m/swep1rcr-fix) by ph4nt0m (DirectX hook to address lack of z-clear)
 * [swe1r-patcher](https://github.com/JayFoxRox/swe1r-patcher) by JayFoxRox (small enhancements for swep1rcr.exe)
