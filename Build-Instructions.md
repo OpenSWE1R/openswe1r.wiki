@@ -117,7 +117,7 @@ cmake -G 'MSYS Makefiles' ..
 **Building**
 
 ```
-mingw32-make
+make
 ```
 
 ## macOS <img align="right" width="50px" height="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/80px-Apple_logo_black.svg.png" alt="MacOS">
