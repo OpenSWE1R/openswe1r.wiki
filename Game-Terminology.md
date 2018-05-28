@@ -7,13 +7,18 @@ We do know that the game is related to the Sith Engine.
 
 Furthermore, filenames for `assert()` reveal some terms. Example: "D:\devel.QA5\pc_gnome\SpecPlat\rdroid_gnome\Jones3D\Libs\Std\Win95\stdDisplay.c"
 
+## Rover
+
+There are many hints to "Rover" in the game files and binary, which was probably the projectname for SWE1R.
+
 ## Sith Engine
 
 The "data/default.mat" file is in a [Sith Engine file](https://en.wikipedia.org/wiki/Sith_(game_engine)) format as seen in ["Star Wars: Jedi Knight - Dark Forces II"](https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II)
 
 ## gnome
 
-Possibly a codename for SWE1R?
+Possibly a codename for the Windows version of SWE1R?
+Where the N64 version just says "VERSION" the PC version says "GNOME VERSION"
 
 ## r_droid
 
