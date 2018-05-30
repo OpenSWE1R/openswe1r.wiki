@@ -91,21 +91,11 @@ These MINGW Shells are also included with MSYS2 and are available from your Wind
 
 **x86:**
 ```
-mkdir unicorn
-cd unicorn
-wget https://raw.githubusercontent.com/Alexpux/MINGW-packages/master/mingw-w64-unicorn/PKGBUILD
-MINGW_INSTALLS=mingw32 makepkg-mingw -sLf -i
-cd ..
-pacman -S mingw-w64-i686-SDL2 mingw-w64-i686-glew mingw-w64-i686-openal mingw-w64-i686-enet mingw-w64-i686-cmake
+pacman -S mingw-w64-i686-cmake mingw-w64-i686-unicorn mingw-w64-i686-SDL2 mingw-w64-i686-glew mingw-w64-i686-openal mingw-w64-i686-enet
 ```
 **x64:**
 ```
-mkdir unicorn
-cd unicorn
-wget https://raw.githubusercontent.com/Alexpux/MINGW-packages/master/mingw-w64-unicorn/PKGBUILD
-MINGW_INSTALLS=mingw64 makepkg-mingw -sLf -i
-cd ..
-pacman -S mingw-w64-x86_64-SDL2 mingw-w64-x86_64-glew mingw-w64-x86_64-openal mingw-w64-x86_64-enet mingw-w64-x86_64-cmake
+pacman -S mingw-w64-x86_64-cmake mingw-w64-x86_64-unicorn mingw-w64-x86_64-SDL2 mingw-w64-x86_64-glew mingw-w64-x86_64-openal mingw-w64-x86_64-enet
 ```
 
 **Generate build files**
