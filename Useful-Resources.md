@@ -8,6 +8,7 @@
 # Related Projects and Documentation
 
 * [swe1r-tools](https://github.com/OpenSWE1R/swe1r-tools) (various tools to work with the game files)
+* [swe1r-re](https://github.com/OpenSWE1R/swe1r-re) (a decompilation and research effort, useful low-level info)
 * [Sw_Racer](https://github.com/Olganix/Sw_Racer/) by Olganix (functional tools to work with the modelblock)
 * [SWE1R.Assets](https://github.com/akopetsch/SWE1R.Assets) by akopetsch (library and tools to access game assets)
 * [RacerTools](https://github.com/Jisti007/RacerTools) by Jisti007 (trainer for speedrunning)
