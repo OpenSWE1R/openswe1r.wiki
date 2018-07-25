@@ -2,6 +2,8 @@ There are some known bugs in the original game:
 
 ## swep1rcr.exe
 
+#### Known minor issues
+
 * Skipping the intro cutscene by pressing enter will prevent a boost-start from working, as the game considers it an early start. The issue does not happen when skipping the cutscene with <kbd>Space</kbd> or <kbd>Esc</kbd>
 * Audio streaming thread and main thread access the same data, but are not synchronized (Fixed in GOG.com 1.0)
 * The original game only supports up to 64 display modes, anything after that is ignored; that is not enough for modern systems (patched in GOG.com 1.0 hotfix2).
@@ -23,6 +25,18 @@ There are some known bugs in the original game:
 * Ben Quadinaros' pod sometimes clips into the ground during gameplay
 * Texture filter which (probably) should only invert color (and preserve alpha) always sets alpha to 0xF (100%)
 *  [If your pod got damaged on the last race you can’t repair your parts for the rest of the game](https://www.reddit.com/r/Games/comments/8ga1kp/star_wars_episode_i_racer_now_available_on_gogcom/dyaf5sz/).
+
+#### Multiplayer Podracer Select Bug
+
+*(Infesord explained this on Discord)*
+
+When the Multiplayer Podracer Select Bug (MPSB) triggers, the player experiencing it can still go to the podracer select screen at the multiplayer lobby, but it locks on Anakin Skywalker only. This forces the player to choose between staying with the podracer they currently had in the previous race by escaping the select screen, picking Anakin and forever being stuck with him, or completely restarting the whole game to clear the bug.
+
+The MPSB cannot be triggered in a multiplayer game with just one person in the lobby, making it much harder to test. When you do have two or more players however it can still affect anyone in the multiplayer session, including the host of the lobby. The MPSB can affect just 1 player or multiple players depending on if they do the pre-requisite actions to trigger it as I will mention next.
+The MPSB occurs if at any point after TWO (2) races are completed, a player goes to the podracer select screen (in the lobby setting up for THEIR third multiplayer race of that current .exe game session) and then simply LOOKING left or right at any other racer besides the one they were just raced with, and then completing a third race will trigger the bug. If a player simply goes into the racer select screen to look at their current racer from the 2nd race but DOESN'T look at other racers, that will not trigger the bug.
+
+It could be even nastier to figure out with lobbies of 3 or more people as there are a lot more variables to consider.
+</details>
 
 ## Courses
 
