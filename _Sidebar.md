@@ -1,7 +1,8 @@
 **Navigation**
 
-* [[Home]]
-* [[Useful Resources]]
+* **General**
+    * [[Home]]
+    * [[Useful Resources]]
 
 * **OpenSWE1R**
     * [[Getting Started]]
