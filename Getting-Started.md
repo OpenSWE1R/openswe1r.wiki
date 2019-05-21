@@ -8,9 +8,9 @@ You should have a working installation of OpenSWE1R afterwards.
 
 **Table of contents**
 
-- [Option 1: Installing the demo version](#option-1-installing-the-demo-version)
-- [Option 2: Installing from disc](#option-2-installing-from-disc)
-- [Option 3: Installing from GOG.com](#option-3-installing-from-gogcom)
+- [Option 1: Installing the demo version](#option-1-installing-the-demo-version-)
+- [Option 2: Installing from disc](#option-2-installing-from-disc-)
+- [Option 3: Installing from GOG.com](#option-3-installing-from-gogcom-)
 
 ---
 
